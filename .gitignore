@@ -1,0 +1,13 @@
+# Dependencies and generated build output
+node_modules/
+.next/
+out/
+dist/
+build/
+.open-next/
+.wrangler/
+*.tsbuildinfo
+
+# Local environment and secrets (including examples)
+.env*
+.dev.vars*
